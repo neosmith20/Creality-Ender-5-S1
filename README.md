@@ -1,12 +1,11 @@
 <div align="center">
-  <b>Config files+ for my Creality Ender-5 S1 3D Printer, which uses Klipper on MainsailOS and runs on a Raspberry Pi 4B with a 7-inch touch screen.</b><br>
-  Now with upgraded Bigtreetech SKR 3 EZ Motherboard.
+  <h1>Config files+ for my Creality Ender-5 S1 3D Printer, which uses Klipper on MainsailOS and runs on a Raspberry Pi 4B with a 7-inch touch screen.</h1>
+  Now with Bigtreetech SKR 3 EZ Motherboard and Linear Rails Upgrade.
 </div>
 
 ---
 
 ### List of items used:
-
 - [Creality Ender-5 S1](https://www.creality.com/products/ender-5-s1-3d-printer)
 - [Creality Ender-5 S1 Acrylic Enclosure](https://www.amazon.com/Creality-Ender-S1-Enclosure-Temperature/dp/B0BXD9VKF6)
 - [Raspberry Pi 4B](https://www.amazon.com/gp/product/B0899VXM8F)
@@ -30,8 +29,19 @@
 - [StarTech 3ft Right Angle USB Cable](https://www.amazon.com/dp/B003B454YY)
 - [Anker USB-C Adapter](https://www.amazon.com/dp/B08HZ6PS61)
 
+---
+
   <div align="center">
   <b>Upgraded or New Parts as of December 15th, 2025</b>
 </div>
 
 - [BIGTREETECH Smart Filament Sensor Filament V2.0](https://www.amazon.com/BIGTREETECH-SFS-V2-0-Filament-Compatible/dp/B0C77J36T3)
+
+---
+
+  <div align="center">
+  <b>Upgraded or New Parts as of December, 2026</b>
+  </div>
+  
+- [Ender 5 S1 ADXL Mount](https://www.printables.com/model/554708-ender-5-s1-adxl-mount) / [Fly ADXL345 Accelerometer USB Board](https://www.amazon.com/dp/B0DBVMQ92K)
+- [Ender 5 S1 Linear Rails Upgrade](https://www.printables.com/model/845077-ender-5-s1-linear-rails-upgrade)
